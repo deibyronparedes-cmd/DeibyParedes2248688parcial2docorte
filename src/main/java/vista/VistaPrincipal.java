@@ -249,7 +249,7 @@ public class VistaPrincipal extends javax.swing.JFrame {
     }//GEN-LAST:event_jButton2ActionPerformed
 
     private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
- 
+// 
     DecimalFormat df = new DecimalFormat("$ #,###.00");
 
     
