@@ -4,7 +4,7 @@ public class Estudiante extends Persona {
     private String codigo;
     private String carrera;
 
-    // Constructor
+ 
     public Estudiante(String nombre, String direccion, String telefono, String fechaNacimiento,
                       String codigo, String carrera) {
         super(nombre, direccion, telefono, fechaNacimiento);
@@ -12,7 +12,7 @@ public class Estudiante extends Persona {
         this.carrera = carrera;
     }
 
-    // Getters y Setters
+    
     public String getCodigo() {
         return codigo;
     }
@@ -29,7 +29,7 @@ public class Estudiante extends Persona {
         this.carrera = carrera;
     }
 
-    // Sobreescritura
+    
     @Override
     public String toString() {
         return "Estudiante: " + getNombre() + " - Código: " + codigo;
