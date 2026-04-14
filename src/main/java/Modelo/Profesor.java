@@ -6,7 +6,7 @@ public class Profesor extends Persona {
     private double salarioHora;
     private int horasMes;
 
-    // Constructor
+   
     public Profesor(String nombre, String direccion, String telefono, String fechaNacimiento,
                     String cedula, String area, double salarioHora, int horasMes) {
         super(nombre, direccion, telefono, fechaNacimiento);
@@ -16,7 +16,7 @@ public class Profesor extends Persona {
         this.horasMes = horasMes;
     }
 
-    // Métodos clave
+    
     public double calcularSalario() {
         double salarioBase = salarioHora * horasMes;
         return salarioBase + (salarioBase * 0.30);
@@ -26,7 +26,7 @@ public class Profesor extends Persona {
         return calcularSalario() * 0.19;
     }
 
-    // Getters y Setters
+    
     public String getCedula() {
         return cedula;
     }
@@ -59,7 +59,7 @@ public class Profesor extends Persona {
         this.horasMes = horasMes;
     }
 
-    // Sobreescritura (polimorfismo)
+   
     @Override
     public String toString() {
     DecimalFormat df = new DecimalFormat("#,###");
