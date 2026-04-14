@@ -227,7 +227,7 @@ public class VistaPrincipal extends javax.swing.JFrame {
         double salario = Double.parseDouble(txtSalario.getText().trim());
         int horas = Integer.parseInt(txtHoras.getText().trim());
 
-        // Validación
+      
         if (nombre.isEmpty()) {
             JOptionPane.showMessageDialog(this, "Ingrese el nombre");
             return;
@@ -238,7 +238,7 @@ public class VistaPrincipal extends javax.swing.JFrame {
 
         JOptionPane.showMessageDialog(this, "Profesor agregado correctamente");
 
-        // Limpiar
+       
         txtNombreProf.setText("");
         txtSalario.setText("");
         txtHoras.setText("");
@@ -249,15 +249,15 @@ public class VistaPrincipal extends javax.swing.JFrame {
     }//GEN-LAST:event_jButton2ActionPerformed
 
     private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
- // Formato de números
+ 
     DecimalFormat df = new DecimalFormat("$ #,###.00");
 
-    // Obtener datos
+    
     String estudiantes = controlador.mostrarEstudiantes();
     String profesores = controlador.mostrarProfesores();
     double prestaciones = controlador.totalPrestaciones();
 
-    // Mostrar en el área de texto
+    
     txtAreaTexto.setText(
         "=========== ESTUDIANTES ===========\n" +
         estudiantes +
@@ -277,14 +277,14 @@ public class VistaPrincipal extends javax.swing.JFrame {
         return;
     }
 
-    // Crear objeto
+    
     Estudiante e = new Estudiante(nombre, "", "", "", codigo, "");
     controlador.agregarEstudiante(e);
 
-    // Mensaje
+    
     JOptionPane.showMessageDialog(this, "Estudiante agregado correctamente");
 
-    // Limpiar campos
+    
     txtNombreEst.setText("");
     txtCodigo.setText("");
     }//GEN-LAST:event_jButton1ActionPerformed
