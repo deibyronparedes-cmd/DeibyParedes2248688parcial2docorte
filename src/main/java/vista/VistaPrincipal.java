@@ -227,7 +227,7 @@ public class VistaPrincipal extends javax.swing.JFrame {
         double salario = Double.parseDouble(txtSalario.getText().trim());
         int horas = Integer.parseInt(txtHoras.getText().trim());
 
-      
+      //
         if (nombre.isEmpty()) {
             JOptionPane.showMessageDialog(this, "Ingrese el nombre");
             return;
