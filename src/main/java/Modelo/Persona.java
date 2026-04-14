@@ -6,7 +6,7 @@ public class Persona {
     private String telefono;
     private String fechaNacimiento;
 
-    // Constructor
+   
     public Persona(String nombre, String direccion, String telefono, String fechaNacimiento) {
         this.nombre = nombre;
         this.direccion = direccion;
@@ -14,7 +14,7 @@ public class Persona {
         this.fechaNacimiento = fechaNacimiento;
     }
 
-    // Getters y Setters
+    
     public String getNombre() {
         return nombre;
     }
