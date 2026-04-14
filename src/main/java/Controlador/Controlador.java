@@ -35,13 +35,13 @@ public class Controlador {
         return resultado;
     }
 
-   
+   //
     public void ordenarProfesoresPorSalario() {
         Collections.sort(listaProfesores, (a, b) ->
                 Double.compare(b.calcularSalario(), a.calcularSalario()));
     }
 
-    
+    //
     public String mostrarProfesores() {
         ordenarProfesoresPorSalario();
         String resultado = "";
